@@ -53,7 +53,7 @@ nav {
 
 .header button {
     background-color:#3882F6;
-    color: white;
+    color: #F9FAF8;
     padding: 5px;
     border: transparent;
     border-radius: 5px;
@@ -108,4 +108,39 @@ nav {
     color:#1F2937;
     font-size: 36px;
     font-weight: 300;
+}
+
+.footer {
+    display: flex;
+    padding: 5%;
+    justify-content: center;
+}
+
+.footerCard {
+    background-color: #3882F6;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+    padding: 2%;
+    padding-left: 15%;
+    padding-right: 15%;
+
+    color: #F9FAF8;
+    border-radius: 5px;
+    gap: 10%;
+}
+
+.footerCardInfo {
+    
+}
+
+.footerCard button {
+    background-color:#3882F6;
+    color: #F9FAF8;
+    border-color: #F9FAF8;
+    border-radius: 5px;
+    padding-left: 5%;
+    padding-right: 5%;
+    
 }
