@@ -74,22 +74,27 @@ nav {
 .infoPoints {
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: center;
     padding: 5%;
+    gap: 40px;
 }
 
 .infoSample img {
-    width: 100px;
-    height: 100px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;        /* keeps image proportions nice */
+    margin-bottom: 10px;
 }
 
 .infoSample {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
 .infoSample p {
-    align-self: center;
+
 }
 
 .quote {
