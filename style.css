@@ -120,11 +120,11 @@ nav {
     background-color: #3882F6;
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-between;
 
     padding: 2%;
-    padding-left: 15%;
-    padding-right: 15%;
+    padding-left: 10%;
+    padding-right: 10%;
 
     color: #F9FAF8;
     border-radius: 5px;
@@ -140,7 +140,7 @@ nav {
     color: #F9FAF8;
     border-color: #F9FAF8;
     border-radius: 5px;
-    padding-left: 5%;
-    padding-right: 5%;
-    
+    width: 100px;
+    height: 25px;
+    align-self: center;
 }
