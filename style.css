@@ -91,3 +91,21 @@ nav {
 .infoSample p {
     align-self: center;
 }
+
+.quote {
+    display: flex;
+    justify-content: center;
+    padding: 10%;
+
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+
+    background-color: #E5E7EB;
+}
+
+.quote p {
+    color:#1F2937;
+    font-size: 36px;
+    font-weight: 300;
+}
