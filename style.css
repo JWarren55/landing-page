@@ -1,0 +1,21 @@
+nav {
+    display: flex;
+    
+    justify-content: space-between; 
+    align-items: center; 
+    padding-left: 20%;
+    padding-right: 20%;
+    background-color: rgb(31, 41, 55);
+    color: white;
+
+    /* gap: 10px; */
+}
+
+.navItems {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-left: 20px;
+    
+    text-decoration: none;
+}
