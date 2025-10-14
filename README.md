@@ -2,6 +2,8 @@
 
 ## Live Demo
 
+https://jwarren55.github.io/landing-page/
+
 ## description
 A landing page for odin project
 
@@ -11,3 +13,4 @@ A landing page for odin project
 - info
 - quote
 - footer 
+- Copyright bar
